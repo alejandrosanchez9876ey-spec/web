@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Votaciones de Héroes Nacionales</title>
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+    <body>
+  
+  <!-- 1️⃣ Intro de bienvenida -->
+  <div class="votaciones-intro">
+      <div class="votaciones-overlay"></div>
+      <div class="votaciones-content">
+          <h1 class="votaciones-title">🇭🇳 Bienvenido al Sistema de Votaciones</h1>
+          <p class="votaciones-subtitle">Instituto Rafael Pineda Ponce</p>
+          <p class="votaciones-message">Ejercemos nuestro derecho con orgullo, compromiso y amor a Honduras.  
+          Cada voto cuenta, cada voz importa.</p>
+          <a href="#sistema" class="btn-votar">Ingresar al Sistema</a>
+      </div>
+  </div>
+
+  <!-- 2️⃣ Contenido principal del sistema de votaciones -->
+  <div id="sistema">
+      <!-- Aquí va todo tu sistema: opciones de votación, formularios, botones, etc. -->
+  </div>
+
+  <!-- 3️⃣ JavaScript al final del body -->
+  <script>
+    document.querySelector('.btn-votar').addEventListener('click', function(e) {
+        e.preventDefault();
+        const intro = document.querySelector('.votaciones-intro');
+        intro.style.transition = "opacity 1s";
+        intro.style.opacity = 0;
+        setTimeout(() => {
+            window.location.href = this.href;
+        }, 1000);
+    });
+  </script>
+
+</body>
+
+
+    <div class="container">
+        <header class="main-header">
+            <h1 class="heading-1">Sistema de Votación de Héroes Nacionales</h1>
+            <p class="subtitle">Instituto Rafael Pineda Ponce</p>
+            <p>Un homenaje a la historia de Honduras</p>
+        </header>
+
+        <section class="hero-section">
+            <div class="hero-card">
+                <a href="P. Lempira.html">
+                    <img src="imagenes/LA.jpg" alt="Imagen de Lempira">
+                    <h3>Lempira</h3>
+                </a>
+            </div>
+            <div class="hero-card">
+                <a href="P Morazan.html">
+                    <img src="imagenes/FM.jpg" alt="Imagen de Francisco Morazán">
+                    <h3>Francisco Morazán</h3>
+                </a>
+            </div>
+            <div class="hero-card">
+                <a href="P Jose TR.html">
+                    <img src="imagenes/JR.jpg" alt="Imagen de José Trinidad Reyes">
+                    <h3>José Trinidad Reyes</h3>
+                </a>
+            </div>
+            <div class="hero-card">
+                <a href="P JTC.html">
+                    <img src="imagenes/JC.jpg" alt="Imagen de José Trinidad Cabañas">
+                    <h3>José Trinidad Cabañas</h3>
+                </a>
+            </div>
+        </section>
+
+        <div class="main-box">
+            <div class="info-box">
+    <h2>La Importancia de las Votaciones</h2>
+    <p>
+        Las votaciones representan el pilar fundamental de la participación democrática. 
+        Son el medio mediante el cual los ciudadanos ejercen su derecho a expresar sus opiniones, 
+        elegir a sus representantes y decidir sobre asuntos de interés público. 
+        Realizar votaciones periódicas garantiza transparencia, legitimidad y responsabilidad en 
+        la toma de decisiones, fomentando una sociedad más equitativa, informada y participativa.
+    </p>
+    <p>
+        Cada voto cuenta y contribuye a fortalecer la voz colectiva de la ciudadanía. 
+        Participar activamente en los procesos electorales no solo es un deber cívico, 
+        sino también un compromiso con el futuro de nuestra comunidad.
+    </p>
+        Agradecemos su participacion en esta votacion
+</div>
+
+    </div>
+    <div class="button-container" style="text-align: center; margin-top: 30px;">
+    <a href="Instituto.html" class="btn-primary">Volver al Instituto</a>
+</div>
+</body>
+</html>
