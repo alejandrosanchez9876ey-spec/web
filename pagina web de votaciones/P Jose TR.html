@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Votación por José Trinidad Reyes</title>
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="main-header">
+            <h1 class="heading-1">Votación por Jose Trinidad Reyes</h1>
+            <p class="subtitle">Héroe Nacional de Honduras</p>
+        </header>
+
+        <div class="hero-profile">
+            <img src="imagenes/JR.jpg" alt="Imagen de Reyes" class="hero-image">
+            <div class="hero-info">
+                <h2>Biografía y Legado</h2>
+                <p><strong>José Trinidad Reyes Sevilla (1797-1855)</strong> fue un presbítero, educador, escritor, músico y poeta hondureño, considerado el fundador de la educación superior en Honduras y la Universidad Nacional Autónoma de Honduras (UNAH). Su figura es crucial para la cultura y educación del país. Votar por él es reconocer su legado en el desarrollo intelectual y social de Honduras. Su obra y pensamiento continúan inspirando el progreso nacional.</p>
+            </div>
+        </div>
+
+        <form id="voteFormJoseTR">
+            <div class="form-group">
+                <label for="idVotante">ID del Votante:</label>
+                <input type="text" id="idVotante" name="idVotante" required>
+            </div>
+            <div class="form-group">
+                <label for="nombreVotante">Nombre Completo:</label>
+                <input type="text" id="nombreVotante" name="nombreVotante" required>
+            </div>
+            <button type="submit" class="btn-primary">Votar por Reyes</button>
+        </form>
+        <p id="voteMessage" class="message"></p>
+
+        <a href="votaciones.html" class="btn-secondary">Volver a la Página de Votaciones</a>
+    </div>
+
+    <script>
+        document.getElementById('voteFormJoseTR').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const idInput = document.getElementById('idVotante');
+            const nameInput = document.getElementById('nombreVotante');
+            const voteBtn = this.querySelector('.btn-primary');
+            const message = document.getElementById('voteMessage');
+
+            const heroName = 'Reyes';
+            const id = idInput.value.trim();
+            const name = nameInput.value.trim();
+
+            const voterData = JSON.parse(localStorage.getItem('voterData')) || {};
+
+            if (id && name) {
+                if (voterData[id]) {
+                    message.innerText = `Lo sentimos, ya has emitido tu voto.`;
+                    message.style.color = 'red';
+                    return;
+                }
+
+                voterData[id] = { name: name, votedFor: heroName };
+                localStorage.setItem('voterData', JSON.stringify(voterData));
+
+                message.innerText = `¡Gracias! Has votado por ${heroName}.`;
+                message.style.color = 'green';
+                idInput.disabled = true;
+                nameInput.disabled = true;
+                voteBtn.disabled = true;
+
+            } else {
+                message.innerText = `Por favor, ingresa tu ID y nombre completos.`;
+                message.style.color = 'red';
+            }
+        });
+    </script>
+</body>
+</html>

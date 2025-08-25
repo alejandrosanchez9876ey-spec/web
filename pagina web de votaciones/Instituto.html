@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Instituto Rafael Pineda Ponce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+<div class="intro">
+    <div class="intro-content">
+        <h1 class="intro-title">Instituto Rafael Pineda Ponce</h1>
+        <p class="intro-subtitle">Excelencia, compromiso y futuro</p>
+    </div>
+</div>
+
+
+    <div class="container">
+        <div class="header">
+            <div class="logo"><img src="imagenes/LG.jpg" alt="Logo del Instituto Rafael Pineda Ponce" width="100" height="100"></div>
+            <div class="title">Instituto Rafael Pineda Ponce</div>
+        </div>
+
+        <div class="main-box">
+            <div class="section">
+                <h2>Información sobre el Instituto</h2>
+                <p>El Instituto Rafael Pineda Ponce es una institución educativa comprometida con la excelencia académica y la formación integral de sus estudiantes. Nuestra misión es fomentar el pensamiento crítico, la creatividad y los valores cívicos, preparando a los jóvenes para los desafíos del futuro y para contribuir activamente al desarrollo de Honduras. Nos esforzamos por ofrecer un ambiente de aprendizaje innovador y de apoyo, donde cada estudiante pueda alcanzar su máximo potencial.</p>
+            </div>
+
+            <div class="section">
+                <h2>Directiva del Instituto</h2>
+                <div class="directiva-container">
+                    <div class="directiva-text">
+                        <p>La directiva del Instituto Rafael Pineda Ponce está compuesta por profesionales dedicados a la mejora continua del sistema educativo y al bienestar de nuestra comunidad estudiantil. Su liderazgo y experiencia garantizan un ambiente propicio para que los estudiantes puedan desarrollar sus capacidades intelectuales, emocionales y sociales. Nuestra misión es inspirar el aprendizaje permanente y preparar a los estudiantes para ser ciudadanos críticos, responsables y comprometidos con el desarrollo sostenible de su país.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Historia del Instituto</h2>
+                <p>Fundado en [Año de Fundación], el Instituto Rafael Pineda Ponce ha sido un pilar en la educación de [Ciudad/Región]. Nombrado en honor a [Breve razón del nombre, ej: "un destacado educador y político hondureño"], nuestra institución ha crecido y evolucionado, adaptándose a los tiempos pero manteniendo siempre su compromiso con la excelencia y el servicio a la juventud hondureña. Hemos visto a generaciones de estudiantes pasar por nuestras aulas, muchos de los cuales hoy son profesionales exitosos y contribuyentes activos a la sociedad.</p>
+            </div>
+        </div>
+    </div>
+
+<div class="section">
+    <h2>Nuestra Institución</h2>
+    <p>Aquí puedes ver una vista de nuestro colegio:</p>
+    <div class="gallery-container">
+  <div class="gallery-track">
+    <img src="imagenes/CO.jpg" alt="Foto 1">
+    <img src="imagenes/JF.jpg" alt="Un Grandioso profesor">
+    <img src="imagenes/SJ.jpg" alt="Alumnos de Alto Rendimiento">
+    <img src="imagenes/GP.jpg" alt="Foto 4">
+    <img src="imagenes/BP.jpg" alt="Foto 5">
+  </div>
+</div>
+
+</div>
+
+        <div class="button-container">
+            <a href="Votaciones.html" class="btn-primary">Ir a Página Principal del Sistema</a>
+        </div>
+
+        <div class="contact-final">
+            <h2>Contacto</h2>
+           <p><span>📧</span> Facebook: <a href= "https://www.facebook.com/share/1D6xmCXfyE/">Facebook</a></p>
+            <p><span>📞</span> Teléfono: +504 9593-6826</p>
+            <p><span>📍</span> Dirección: La Lima, Cortes, Honduras</p>
+            <div class="map">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2929.3551145537876!2d-87.94007422635903!3d15.445792155828933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f6643d49687fa15%3A0xadb31ffd913f62c1!2sInstituto%20Rafael%20Pineda%20Ponce!5e1!3m2!1ses-419!2shn!4v1756107864637!5m2!1ses-419!2shn" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>" 
+            width="100%" height="100%" style="border:0;" 
+            allowfullscreen="" loading="lazy">
+        </iframe>
+    </div>
+</div>
+<script>
+  const track = document.querySelector(".gallery-track");
+  const clone = track.innerHTML;
+  track.innerHTML += clone; // Duplica las imágenes para loop continuo
+</script>
+</body>
+</html>
